@@ -1,0 +1,5 @@
+Standard,Purpose,Strengths,Weaknesses,Use Case
+CommonMark,Unambiguous baseline standard for basic text formatting,"Predictable, universal, lightweight","Bare-bones, missing features, no extensibility",General-purpose text formatting
+Pandoc Markdown,Flexible intermediate format for publishing to dozens of outputs,"Maximum flexibility, complex doc structure, metadata & scholarly annotations","Text can become cluttered by markup, difficult to render",Academic publishing and document conversion
+MyST Markdown,Blend rich scientific publishing with interactive Jupyter notebook structures,"Data-driven books, interactive documents, highly extensible","Steeper learning curve, limited tool support",Data science and academic research
+GitHub Flavored Markdown,Practical day-to-day utility features for software development workflows,"Standard for developer workflows, supported by most developer tools","No academic or publishing tools, low extensibility",Software development documentation

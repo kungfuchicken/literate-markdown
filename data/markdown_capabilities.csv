@@ -1,0 +1,24 @@
+Capability,CommonMark,Pandoc,MyST,GFM
+Headings,Yes,Yes,Yes,Yes
+Emphasis/Bold,Yes,Yes,Yes,Yes
+Links/Images,Yes,Yes,Yes,Yes
+Code blocks,Yes,Yes,Yes,Yes
+Block quotes,Yes,Yes,Yes,Yes
+Lists,Yes,Yes,Yes,Yes
+Tables,No,Yes,Yes,Yes
+Task lists,No,No,Yes,Yes
+Footnotes,No,Yes,Yes,No
+Citations (.bib),No,Yes,Yes,No
+Frontmatter (YAML),No,Yes,Yes,No
+Admonitions,No,Partial,Yes,No
+Tabs,No,No,Yes,No
+Dropdowns,No,No,Yes,No
+Math (inline),No,Yes,Yes,No
+Math (display/labeled),No,Yes,Yes,No
+Cross-references,No,Yes,Yes,No
+Glossary/Terms,No,No,Yes,No
+Figures with captions,No,Yes,Yes,No
+Sidebars/Marginals,No,No,Yes,No
+Inline evaluation,No,No,Yes,No
+Notebook embedding,No,No,Yes,No
+Proofs/Theorems,No,No,Yes,No
